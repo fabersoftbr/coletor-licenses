@@ -105,6 +105,13 @@
       "eid": "BTM06",
       "issuedAt": "2026-11-03T18:08:14.085Z",
       "revoked": false
+    },
+    {
+      "lid": "1b8b40f1-97f7-43c0-a5db-17846eed3b6c",
+      "eid": "WR033",
+      "issuedAt": "2026-12-14T20:41:51.908Z",
+      "note": "CAMACO - WR033",
+      "revoked": false
     }
   ]
 }
